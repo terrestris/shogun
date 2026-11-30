@@ -6,9 +6,9 @@ on:
         required: true
         type: string
     secrets:
-      nexus_user:
+      reposilite_user:
           required: true
-      nexus_pass:
+      reposilite_password:
           required: true
       docker_registry_user:
         required: true
@@ -94,9 +94,8 @@ jobs:
           servers: |
             [
               { "id": "hub.terrestris.de", "username": "${{ secrets.DOCKER_REGISTRY_USER }}", "password": "${{ secrets.DOCKER_REGISTRY_PASSWORD }}" },
-              { "id": "nexus.terrestris.de", "username": "${{ secrets.nexus_user }}", "password": "${{ secrets.nexus_pass }}" },
-              { "id": "terrestris-nexus", "username": "${{ secrets.nexus_user }}", "password": "${{ secrets.nexus_pass }}" },
-              { "id": "terrestris-nexus-snapshots", "username": "${{ secrets.nexus_user }}", "password": "${{ secrets.nexus_pass }}" }
+              { "id": "reposilite-repository-releases", "username": "${{ secrets.reposilite_user }}", "password": "${{ secrets.reposilite_password }}" },
+              { "id": "reposilite-repository-snapshots", "username": "${{ secrets.reposilite_user }}", "password": "${{ secrets.reposilite_password }}" }
             ]
 
       - name: Ensure latest Docker image registry
