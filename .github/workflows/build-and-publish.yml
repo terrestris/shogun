@@ -35,8 +35,8 @@ jobs:
         servers: |
           [
             { "id": "hub.terrestris.de", "username": "${{ secrets.DOCKER_REGISTRY_USER }}", "password": "${{ secrets.DOCKER_REGISTRY_PASSWORD }}" },
-            { "id": "reposilite-repository-releases", "username": "${{ secrets.REPOSILITE_USER }}", "password": "${{ secrets.REPOSILITE_PASSWORD }}" },
-            { "id": "reposilite-repository-snapshots", "username": "${{ secrets.REPOSILITE_USER }}", "password": "${{ secrets.REPOSILITE_PASSWORD }}" }
+            { "id": "reposilite-repository-releases", "username": "${{ secrets.MAVEN_REGISTRY_USER }}", "password": "${{ secrets.MAVEN_REGISTRY_PASSWORD }}" },
+            { "id": "reposilite-repository-snapshots", "username": "${{ secrets.MAVEN_REGISTRY_USER }}", "password": "${{ secrets.MAVEN_REGISTRY_PASSWORD }}" }
           ]
 
     - name: Install dependencies

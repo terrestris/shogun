@@ -6,9 +6,9 @@ on:
         required: true
         type: string
     secrets:
-      reposilite_user:
+      maven_registry_user:
           required: true
-      reposilite_password:
+      maven_registry_password:
           required: true
       docker_registry_user:
         required: true
@@ -94,8 +94,8 @@ jobs:
           servers: |
             [
               { "id": "hub.terrestris.de", "username": "${{ secrets.DOCKER_REGISTRY_USER }}", "password": "${{ secrets.DOCKER_REGISTRY_PASSWORD }}" },
-              { "id": "reposilite-repository-releases", "username": "${{ secrets.reposilite_user }}", "password": "${{ secrets.reposilite_password }}" },
-              { "id": "reposilite-repository-snapshots", "username": "${{ secrets.reposilite_user }}", "password": "${{ secrets.reposilite_password }}" }
+              { "id": "reposilite-repository-releases", "username": "${{ secrets.maven_registry_user }}", "password": "${{ secrets.maven_registry_password }}" },
+              { "id": "reposilite-repository-snapshots", "username": "${{ secrets.maven_registry_user }}", "password": "${{ secrets.maven_registry_password }}" }
             ]
 
       - name: Ensure latest Docker image registry
