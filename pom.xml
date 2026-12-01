@@ -50,9 +50,9 @@
 
   <repositories>
     <repository>
-      <id>reposilite-repository-releases</id>
+      <id>reposilite-repository-maven-proxy</id>
       <name>terrestris Maven repository</name>
-      <url>https://maven.terrestris.de/releases</url>
+      <url>https://maven.terrestris.de/maven-proxy</url>
     </repository>
     <repository>
       <id>jcenter-snapshots</id>
@@ -63,16 +63,17 @@
 
   <pluginRepositories>
     <pluginRepository>
-      <id>reposilite-repository-releases</id>
-      <url>https://maven.terrestris.de/releases</url>
+      <id>reposilite-repository-maven-proxy</id>
+      <name>terrestris Maven repository</name>
+      <url>https://maven.terrestris.de/maven-proxy</url>
     </pluginRepository>
   </pluginRepositories>
 
   <distributionManagement>
     <repository>
-      <id>reposilite-repository-SHOGun</id>
+      <id>reposilite-repository-shogun</id>
       <name>SHOGun Maven repository</name>
-      <url>https://maven.terrestris.de/SHOGun</url>
+      <url>https://maven.terrestris.de/shogun</url>
     </repository>
   </distributionManagement>
 
