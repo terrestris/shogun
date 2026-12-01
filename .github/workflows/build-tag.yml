@@ -94,8 +94,7 @@ jobs:
           servers: |
             [
               { "id": "hub.terrestris.de", "username": "${{ secrets.DOCKER_REGISTRY_USER }}", "password": "${{ secrets.DOCKER_REGISTRY_PASSWORD }}" },
-              { "id": "reposilite-repository-releases", "username": "${{ secrets.maven_registry_user }}", "password": "${{ secrets.maven_registry_password }}" },
-              { "id": "reposilite-repository-snapshots", "username": "${{ secrets.maven_registry_user }}", "password": "${{ secrets.maven_registry_password }}" }
+              { "id": "reposilite-repository-maven-proxy", "username": "${{ secrets.maven_registry_user }}", "password": "${{ secrets.maven_registry_password }}" }
             ]
 
       - name: Ensure latest Docker image registry
