@@ -1,3 +1,23 @@
+# [26.0.0](https://github.com/terrestris/shogun/compare/v25.1.1...v26.0.0) (2026-12-01)
+
+
+### Bug Fixes
+
+* change maven registry enviroment keys ([b78df13](https://github.com/terrestris/shogun/commit/b78df13f4c45f00cab279cfcab79a72bb027071d))
+* remove snapshot repositories and update repository name ([1f8ed66](https://github.com/terrestris/shogun/commit/1f8ed6603fddd691f72518c0ef0a474764ccdc4c))
+* typo ([3eb2668](https://github.com/terrestris/shogun/commit/3eb26686eceed37d9e9daf064178356c3727ef76))
+* use renamed repositories ([088ab4f](https://github.com/terrestris/shogun/commit/088ab4f1c33bf6c4c262244b9cc8a9f53be9c98f))
+
+
+### chore
+
+* use reposilite as new maven registry ([02319f5](https://github.com/terrestris/shogun/commit/02319f575babd60e7bcc8695298c3b6e46c05b1a))
+
+
+### BREAKING CHANGES
+
+* requires new maven settings
+
 ## [25.1.1](https://github.com/terrestris/shogun/compare/v25.1.0...v25.1.1) (2026-11-25)
 
 
