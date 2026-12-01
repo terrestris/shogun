@@ -50,8 +50,9 @@
 
   <repositories>
     <repository>
-      <id>nexus.terrestris.de</id>
-      <url>https://nexus.terrestris.de/repository/public/</url>
+      <id>reposilite-repository-maven-proxy</id>
+      <name>terrestris Maven repository</name>
+      <url>https://maven.terrestris.de/maven-proxy</url>
     </repository>
     <repository>
       <id>jcenter-snapshots</id>
@@ -62,22 +63,18 @@
 
   <pluginRepositories>
     <pluginRepository>
-      <id>nexus.terrestris.de</id>
-      <url>https://nexus.terrestris.de/repository/public/</url>
+      <id>reposilite-repository-maven-proxy</id>
+      <name>terrestris Maven repository</name>
+      <url>https://maven.terrestris.de/maven-proxy</url>
     </pluginRepository>
   </pluginRepositories>
 
   <distributionManagement>
     <repository>
-      <id>terrestris-nexus</id>
-      <name>Nexus Release Repository</name>
-      <url>https://nexus.terrestris.de/repository/SHOGun/</url>
+      <id>reposilite-repository-shogun</id>
+      <name>SHOGun Maven repository</name>
+      <url>https://maven.terrestris.de/shogun</url>
     </repository>
-    <snapshotRepository>
-      <id>terrestris-nexus-snapshots</id>
-      <name>Nexus Snapshot Repository</name>
-      <url>https://nexus.terrestris.de/repository/SHOGun/</url>
-    </snapshotRepository>
   </distributionManagement>
 
   <modules>

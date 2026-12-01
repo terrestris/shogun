@@ -56,7 +56,7 @@ public class ApplicationInfoService {
         try (InputStream in = getClass().getResourceAsStream(name)) {
             props.load(in);
         } catch (Exception e) {
-            log.error("Could not load build informations from file {}. Please " +
+            log.error("Could not load build information from file {}. Please " +
                     "ensure the file is present and you have built the application " +
                     "completely", name);
             log.trace("Full stack trace: ", e);

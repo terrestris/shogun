@@ -35,9 +35,7 @@ jobs:
         servers: |
           [
             { "id": "hub.terrestris.de", "username": "${{ secrets.DOCKER_REGISTRY_USER }}", "password": "${{ secrets.DOCKER_REGISTRY_PASSWORD }}" },
-            { "id": "nexus.terrestris.de", "username": "${{ secrets.NEXUS_USER }}", "password": "${{ secrets.NEXUS_PASSWORD }}" },
-            { "id": "terrestris-nexus", "username": "${{ secrets.NEXUS_USER }}", "password": "${{ secrets.NEXUS_PASSWORD }}" },
-            { "id": "terrestris-nexus-snapshots", "username": "${{ secrets.NEXUS_USER }}", "password": "${{ secrets.NEXUS_PASSWORD }}" }
+            { "id": "reposilite-repository-maven-proxy", "username": "${{ secrets.MAVEN_REGISTRY_USER }}", "password": "${{ secrets.MAVEN_REGISTRY_PASSWORD }}" }
           ]
 
     - name: Install dependencies
