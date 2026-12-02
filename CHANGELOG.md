@@ -1,3 +1,10 @@
+## [26.0.1](https://github.com/terrestris/shogun/compare/v26.0.0...v26.0.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* add required reposilite mvn settings ([ce74e9e](https://github.com/terrestris/shogun/commit/ce74e9e65ff6d55fe95699197eccdcf000d86245))
+
 # [26.0.0](https://github.com/terrestris/shogun/compare/v25.1.1...v26.0.0) (2026-12-01)
 
 
