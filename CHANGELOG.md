@@ -1,3 +1,10 @@
+# [26.1.0](https://github.com/terrestris/shogun/compare/v26.0.1...v26.1.0) (2026-12-04)
+
+
+### Features
+
+* add new mapboxRenderer field to layer client config ([a79ee1c](https://github.com/terrestris/shogun/commit/a79ee1c9ff85c2fdf73605b6268858e3b04220f0))
+
 ## [26.0.1](https://github.com/terrestris/shogun/compare/v26.0.0...v26.0.1) (2026-12-02)
 
 
