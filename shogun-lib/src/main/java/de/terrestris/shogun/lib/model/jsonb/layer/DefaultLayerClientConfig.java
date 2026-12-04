@@ -20,6 +20,7 @@ import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
 import de.terrestris.shogun.lib.annotation.JsonSuperType;
 import de.terrestris.shogun.lib.model.jsonb.LayerClientConfig;
+import de.terrestris.shogun.lib.enumeration.MapboxRenderer;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -107,4 +108,10 @@ public class DefaultLayerClientConfig implements LayerClientConfig {
         example = "http://localhost/geoserver/ows?service=WMS&request=GetStyles&version=1.1.1&layers=SHOGUN:COUNTRIES"
     )
     private String styleUrl;
+
+    @Schema(
+        description = "The renderer to use for a MapboxVectorLayer (one of 'ol' or 'maplibre')",
+        example = "maplibre"
+    )
+    private MapboxRenderer mapboxRenderer;
 }
