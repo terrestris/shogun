@@ -52,7 +52,7 @@ jobs:
       id: semantic
       uses: cycjimmy/semantic-release-action@v8.1.4
       with:
-        semantic_version: 25
+        semantic_version: 26
         extra_plugins: |
           @semantic-release/changelog@6
           @terrestris/maven-semantic-release@2
